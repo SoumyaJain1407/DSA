@@ -1,7 +1,7 @@
 x=int(input("how many number in the list? "))
 n=[]
 for i in range(x):
-     n.append(input(f"enter {i+1}th element: "))
+     n.append(int(input(f"enter {i+1}th element: ")))
 def majorityElement(nums):
         
         temp_count = 0
